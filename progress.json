@@ -219,5 +219,14 @@
       "Great work fetching and pulling different upstreams!"
     ],
     "status": "Completed"
+  },
+  {
+    "exercise_name": "side-track",
+    "started_at": 1798618248.477049,
+    "completed_at": 1798618252.963538,
+    "comments": [
+      "Branch bug-fix is missing the Git Mastery start commit"
+    ],
+    "status": "Error"
   }
 ]
