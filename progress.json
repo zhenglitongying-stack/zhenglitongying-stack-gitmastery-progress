@@ -228,5 +228,14 @@
       "Branch bug-fix is missing the Git Mastery start commit"
     ],
     "status": "Error"
+  },
+  {
+    "exercise_name": "side-track",
+    "started_at": 1798618760.498656,
+    "completed_at": 1798618765.132649,
+    "comments": [
+      "You aren't currently on the main branch. Checkout to that branch and try again!"
+    ],
+    "status": "Incomplete"
   }
 ]
