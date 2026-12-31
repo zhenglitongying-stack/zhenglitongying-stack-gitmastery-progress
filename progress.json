@@ -273,5 +273,14 @@
       "Branch 'feature/login' is missing, did you correctly rename the branch 'login' to 'feature/login'?"
     ],
     "status": "Incomplete"
+  },
+  {
+    "exercise_name": "branch-rename",
+    "started_at": 1798714039.787868,
+    "completed_at": 1798714042.829313,
+    "comments": [
+      "Great work with renaming the branches on your local repository!"
+    ],
+    "status": "Completed"
   }
 ]
